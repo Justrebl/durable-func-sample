@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "durable_func": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7016",
+      "launchBrowser": false
+    }
+  }
+}
