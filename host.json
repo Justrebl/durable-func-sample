@@ -9,7 +9,7 @@
       "enableLiveMetricsFilters": true
     },
     "logLevel": {
-      "DurableTask.DurableTaskScheduler": "Warning",
+      "DurableTask.DurableTaskScheduler": "Information",
       "DurableTask.Core": "Information"
     }
   },

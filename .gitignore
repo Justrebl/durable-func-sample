@@ -273,3 +273,4 @@ __pycache__/
 __blob*
 __queue*
 __azurite*
+*AzuriteConfig
